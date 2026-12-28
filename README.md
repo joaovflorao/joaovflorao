@@ -2,7 +2,8 @@
 <p>
   <strong>Desenvolvedor de Software | Backend Python</strong> · Brasil
   <br />
-  Desenvolvo sistemas que resolvem problemas reais do negócio: transformo processos manuais em <strong>fluxos automatizados</strong> e conecto informações entre áreas e sistemas. Já trabalhei com regras de <strong>vendas, estoque, armazenagem, produção e RH</strong>, acompanhando as soluções desde o entendimento da necessidade até o uso no dia a dia.
+  <br />
+  Desenvolvo sistemas que resolvem problemas reais do negócio: transformo processos manuais em <strong>fluxos automatizados</strong> e conecto informações entre áreas e sistemas. 
 </p>
  
 ---
