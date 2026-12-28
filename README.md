@@ -1,21 +1,11 @@
-## Olá 👋
-
-Meu nome é João Vítor Florão.
-
-<!--
-**joaoflorao/joaoflorao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h1>Olá, eu sou o João Vítor Florão! 👋</h1>
+<p>
+  <strong>Desenvolvedor de Software | Backend Python</strong> · Brasil
+  <br />
+  Desenvolvo sistemas que resolvem problemas reais do negócio: transformo processos manuais em <strong>fluxos automatizados</strong> e conecto informações entre áreas e sistemas. Já trabalhei com regras de <strong>vendas, estoque, armazenagem, produção e RH</strong>, acompanhando as soluções desde o entendimento da necessidade até o uso no dia a dia.
+</p>
+ 
+---
 
 **Desenvolvedor de Software | Backend Python** · Brasil
 
