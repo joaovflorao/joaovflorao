@@ -8,9 +8,14 @@
  
 ---
 
-**Desenvolvedor de Software | Backend Python** · Brasil
-
-Desenvolvo sistemas que resolvem problemas reais do negócio: transformo processos manuais em fluxos automatizados e conecto informações entre áreas e sistemas. Já trabalhei com regras de vendas, estoque, armazenagem, produção e RH, acompanhando as soluções desde o entendimento da necessidade até o uso no dia a dia.
+## 🛠️ Tecnologias e ferramentas
+ 
+| Categoria | Tecnologias |
+| :--- | :--- |
+| **Stack principal** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logoColor=white) ![Django](https://img.shields.io/badge/-Django-092E20?style=flat&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Odoo](https://img.shields.io/badge/-Odoo-714B67?style=flat&logo=odoo&logoColor=white)<br>![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?style=flat) ![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white) ![Celery](https://img.shields.io/badge/-Celery-37814A?style=flat&logo=celery&logoColor=white) ![Flask](https://img.shields.io/badge/-Flask-000?style=flat&logo=flask&logoColor=white) |
+| **Outras linguagens** | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white) |
+| **Infra e ferramentas** | ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white) ![Bitbucket](https://img.shields.io/badge/-Bitbucket-0052CC?style=flat&logo=bitbucket&logoColor=white) |
+| **Bancos de dados** | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) |
 
 ## 👨‍💻 Sobre mim
 
@@ -21,15 +26,6 @@ Atualmente atuo como Desenvolvedor Pleno na **Ergondata**, onde atuo como refer�
 - **Integrações:** consultas em portais, consumo de APIs e comunicação com sistemas externos;
 - **Geração de documentos:** desenvolvimento de fluxos automatizados de geração, envio e conferência;
 - **Desempenho e produção:** otimização de gargalos (como uma extração reduzida de ~4 min para 14 s), deploy em servidores Linux e investigação de logs de problemas;
-
-## 🛠️ Tecnologias e ferramentas
- 
-| Categoria | Tecnologias |
-| :--- | :--- |
-| **Stack principal** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logoColor=white) ![Django](https://img.shields.io/badge/-Django-092E20?style=flat&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Odoo](https://img.shields.io/badge/-Odoo-714B67?style=flat&logo=odoo&logoColor=white)<br>![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?style=flat) ![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white) ![Celery](https://img.shields.io/badge/-Celery-37814A?style=flat&logo=celery&logoColor=white) ![Flask](https://img.shields.io/badge/-Flask-000?style=flat&logo=flask&logoColor=white) |
-| **Outras linguagens** | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white) |
-| **Infra e ferramentas** | ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white) ![Bitbucket](https://img.shields.io/badge/-Bitbucket-0052CC?style=flat&logo=bitbucket&logoColor=white) |
-| **Bancos de dados** | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) |
 
 ## 📂 Experiência em destaque
 
