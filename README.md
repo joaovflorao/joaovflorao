@@ -81,15 +81,23 @@ Sistema acadêmico que centraliza informações entre professores e alunos, na L
 🔗 [Repositório do AgendaTEC](https://github.com/labnext-faculdade-dom-bosco/AgendaTEC)<br />
 🔗 [LabNext no GitHub](https://github.com/labnext-faculdade-dom-bosco)
 
-### Iniciação científica · Persistência poliglota
-
-Pesquisa sobre como as organizações da região armazenam dados (relacional e NoSQL), com artigo em coautoria publicado na REIC, da Sociedade Brasileira de Computação.
+### Iniciação científica · Persistência poliglota (out/2023 – nov/2024)
+ 
+Pesquisa na Faculdade Dom Bosco sobre o uso de múltiplas tecnologias de armazenamento de dados e o panorama de utilização nas organizações da região, sob orientação de Adriana Paula Zamin Scherer.
+ 
+- **Contexto:** os bancos relacionais foram por décadas a escolha padrão, e o Big Data abriu espaço para os bancos NoSQL, voltados a grandes volumes de dados não estruturados.
+- **Questão investigada:** se as organizações escolhem suas tecnologias de armazenamento pelo propósito de cada uma ou apenas por serem tendências, como forma de traçar a maturidade da área na região.
+- **Publicação:** artigo "Persistência Poliglota: o armazenamento de dados e suas possibilidades" (2024), em coautoria, na REIC, da Sociedade Brasileira de Computação.
 
 🔗 [Ler o artigo](https://doi.org/10.5753/reic.2024.4796)
 
-### stock-predict · TCC
+### TCC · Sistema de apoio à decisão para gestão de estoques
  
-Sistema de apoio à decisão para estoques que compara, item a item, as previsões dos modelos ingênuo, SARIMA, XGBoost e LSTM (Flask, FastAPI, PostgreSQL, Docker).
+Sistema que apoia a decisão de **quanto e quando repor cada item**. Em vez de fixar um único modelo de previsão de demanda, ele compara quatro abordagens item a item e adota a de menor erro.
+ 
+- **Do dado à decisão:** importação de movimentações em CSV com validação linha a linha, previsão de demanda, estoque de segurança, ponto de pedido, quantidade sugerida de compra e ranking de oportunidades.
+- **Modelos:** ingênuo (referência), SARIMA, XGBoost e LSTM, comparados por validação walk-forward com as métricas MAE, RMSE e WAPE.
+- **Engenharia:** aplicação web em Flask, API em FastAPI, PostgreSQL, Docker Compose, autenticação e testes automatizados com pytest.
  
 🔗 [Repositório do stock-predict](https://github.com/joaovflorao/stock-predict)
 
