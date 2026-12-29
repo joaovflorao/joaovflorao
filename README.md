@@ -68,23 +68,30 @@ Desenvolvimento de sistemas para as áreas de vendas, estoque, armazenagem, prod
 
 ## 🌱 Projetos e voluntariado
 
-### [AgendaTEC](https://github.com/labnext-faculdade-dom-bosco/AgendaTEC) · LabNext (voluntariado, ago/2025 – hoje)
+### AgendaTEC · LabNext (voluntariado, ago/2025 – hoje)
 
-Sistema acadêmico que centraliza informações entre professores e alunos, na [LabNext](https://github.com/labnext-faculdade-dom-bosco), agência experimental de TI da Faculdade Dom Bosco. Minha atuação:
+Sistema acadêmico que centraliza informações entre professores e alunos, na LabNext, agência experimental de TI da Faculdade Dom Bosco. Minha atuação:
 
 - **Liderança técnica:** responsável pelas decisões técnicas, pela mentoria de outros desenvolvedores e pela revisão de Pull Requests.
 - **Desenvolvimento:** autor da maior parte do sistema, em Django, com tarefas assíncronas em Celery.
 - **Integrações:** notificações por WhatsApp, login com conta Microsoft (Azure AD) e API do Moodle.
-- **Repositórios:** criação da organização no GitHub, da estrutura do AgendaTEC e dos repositórios [moodle-api](https://github.com/labnext-faculdade-dom-bosco/moodle-api), [moodle-docker](https://github.com/labnext-faculdade-dom-bosco/moodle-docker) e [labnext-caddy](https://github.com/labnext-faculdade-dom-bosco/labnext-caddy).
+- **Repositórios:** criação da organização no GitHub, da estrutura do AgendaTEC e dos repositórios `moodle-api`, `moodle-docker` e `labnext-caddy`.
 - **Produção:** servidor Linux no Azure, deploy com Docker e proxy reverso com HTTPS.
+
+🔗 [Repositório do AgendaTEC](https://github.com/labnext-faculdade-dom-bosco/AgendaTEC)<br />
+🔗 [LabNext no GitHub](https://github.com/labnext-faculdade-dom-bosco)
 
 ### Iniciação científica · Persistência poliglota
 
-Pesquisa sobre como as organizações da região armazenam dados (relacional e NoSQL), com [artigo em coautoria](https://doi.org/10.5753/reic.2024.4796) publicado na REIC, da Sociedade Brasileira de Computação.
+Pesquisa sobre como as organizações da região armazenam dados (relacional e NoSQL), com artigo em coautoria publicado na REIC, da Sociedade Brasileira de Computação.
 
-### [stock-predict](https://github.com/joaovflorao/stock-predict) · TCC
+🔗 [Ler o artigo](https://doi.org/10.5753/reic.2024.4796)
 
+### stock-predict · TCC
+ 
 Sistema de apoio à decisão para estoques que compara, item a item, as previsões dos modelos ingênuo, SARIMA, XGBoost e LSTM (Flask, FastAPI, PostgreSQL, Docker).
+ 
+🔗 [Repositório do stock-predict](https://github.com/joaovflorao/stock-predict)
 
 ## 🎓 Formação
 
