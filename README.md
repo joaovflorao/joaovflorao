@@ -42,11 +42,9 @@ Atualmente atuo como Desenvolvedor Pleno na **Ergondata**, onde atuo como refer�
 - Desenvolvimento e sustentação de clientes em uma esteira de automação de processos em Python.
 - Componentes compartilhados da esteira, integração com portais, relatórios e deploy em servidores Linux.
 
-### Desenvolvedor @ Sakata Sudamerica, antiga Isla Sementes (mai/2024 – jun/2026)
+### Desenvolvedor de Software @ Sakata Sudamerica, antiga Isla Sementes (abr/2022 – jun/2026)
 
-Desenvolvimento de aplicações web e de ERP, com deploy, manutenção e investigação de logs em servidores Linux de produção.
-
-#### Desenvolvedor Python Pleno (set/2025 – jun/2026)
+Desenvolvimento de sistemas para as áreas de vendas, estoque, armazenagem, produção e RH, por meio de integrações entre sistemas, aplicações web em Flask e módulos para o ERP interno utilizando Odoo ERP, incluindo a publicação e a sustentação das aplicações em servidores Linux.
 
 - **Integração ERP legado ↔ Odoo 14:** participação intensa na sincronização bidirecional.
   - Sincronização de produtos reduzida de 1 h para 5 min, trocando 3 consultas por produto por 1 consulta com join.
@@ -56,9 +54,6 @@ Desenvolvimento de aplicações web e de ERP, com deploy, manutenção e investi
 - **Termo de conformidade:** API REST consumida pelo site da empresa, com geração de PDF e pré-carga agendada no lugar de uma consulta pesada a cada requisição.
 - **Responsáveis pelo pedido:** controle no sistema de uma responsabilidade antes marcada pela posse do papel impresso.
 - **Mentoria:** treinamento de desenvolvedores juniores, que passaram a realizar grandes entregas no framework.
-
-#### Desenvolvedor Python Júnior (mai/2024 – ago/2025)
-
 - **Localização de lotes:** sistema de armazenagem em Flask com QR codes e coletores, vários lotes por posição e rastreabilidade de cada movimentação.
 - **Baixas internas:** fluxo em papel substituído por aprovação digital, aviso por e-mail, registro em log e baixa automática no ERP.
 - **Separação de pedidos (participação):** travas de quantidade e validade, com economia de 20 licenças de TSplus.
