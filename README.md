@@ -27,6 +27,14 @@ Atualmente atuo como Desenvolvedor Pleno na **Ergondata**, onde atuo como refer�
 - **Geração de documentos:** desenvolvimento de fluxos automatizados de geração, envio e conferência;
 - **Desempenho e produção:** otimização de gargalos (como uma extração reduzida de ~4 min para 14 s), deploy em servidores Linux e investigação de logs de problemas;
 
+## 📈 Contribuições profissionais
+<a href="https://github.com/joaovflorao-ergondata">
+  <img src="https://brettterpstra.com/contrib/generate?username=joaovflorao-ergondata&theme=github-dark&months=12&width=1200&caption_month=1&caption_day=1&padding=4" alt="Gráfico de contribuições na Ergondata" width="100%" />
+</a>
+<div align="right">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub-contributions-api.jogruber.de%2Fv4%2Fjoaovflorao-ergondata%3Fy%3Dlast&query=%24.total.lastYear&suffix=%20contribui%C3%A7%C3%B5es%20no%20%C3%BAltimo%20ano&label=&color=0d1117&style=flat-square" alt="Contribuições no último ano" />
+</div>
+
 ## 📂 Experiência em destaque
 
 ### Desenvolvedor Pleno @ Ergondata (jun/2026 – hoje)
