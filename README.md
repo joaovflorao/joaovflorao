@@ -39,8 +39,14 @@ Atualmente atuo como Desenvolvedor Pleno na **Ergondata**, onde atuo como refer�
 
 ### Desenvolvedor Pleno @ Ergondata (jun/2026 – hoje)
 
-- Desenvolvimento e sustentação de clientes em uma esteira de automação de processos em Python.
-- Componentes compartilhados da esteira, integração com portais, relatórios e deploy em servidores Linux.
+Desenvolvimento de workflows em uma plataforma de automação (RPA), que atende clientes com regras de negócio e processos individuais. Construção de fluxos de captura e validação de dados, aplicação de regras de cada cliente, geração de documentos e integração com APIs, portais e sistemas externos.
+
+- **Entrega de clientes:** implantação e evolução de fluxos de ponta a ponta, da análise da regra de negócio à operação em produção.
+- **Arquitetura:** participação nas decisões de arquitetura, criação de fluxos próprios e de módulos compartilhados, com a lógica de cada cliente isolada.
+- **Integrações:** consumo de APIs e automação de portais web, incluindo o mapeamento das requisições de sistemas de terceiros.
+- **Documentos e relatórios:** geração e envio automatizado de documentos e entregas agendadas de relatórios por cliente.
+- **Desempenho:** extração de documentos reduzida de ~8 min para ~1 min.
+- **Qualidade e operação:** testes automatizados, deploy em servidores Linux com systemd e sustentação em produção.
 
 ### Desenvolvedor de Software @ Sakata Sudamerica, antiga Isla Sementes (abr/2022 – jun/2026)
 
