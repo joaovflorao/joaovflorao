@@ -103,7 +103,7 @@ Sistema que apoia a decisão de **quanto e quando repor cada item**. Em vez de f
 
 ## 🎓 Formação
 
-- Bacharelado em Sistemas de Informação · Centro Universitário Salesiano Dom Bosco de Porto Alegre (2022 - 2026)
+- Bacharelado em Sistemas de Informação · Centro Universitário Salesiano Dom Bosco (2022 - 2026)
 
 ## 📫 Contato
 
