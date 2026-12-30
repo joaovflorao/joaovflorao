@@ -37,7 +37,7 @@ Atualmente atuo como Desenvolvedor Pleno na **Ergondata**, onde atuo como refer�
 
 ## 📂 Experiência em destaque
 
-### Desenvolvedor Pleno @ Ergondata (jun/2026 – hoje)
+### Desenvolvedor Pleno @ Ergondata (jun/2026 - hoje)
 
 Desenvolvimento de workflows em uma plataforma de automação (RPA), que atende clientes com regras de negócio e processos individuais. Construção de fluxos de captura e validação de dados, aplicação de regras de cada cliente, geração de documentos e integração com APIs, portais e sistemas externos.
 
@@ -48,7 +48,7 @@ Desenvolvimento de workflows em uma plataforma de automação (RPA), que atende 
 - **Desempenho:** extração de documentos reduzida de ~8 min para ~1 min.
 - **Qualidade e operação:** testes automatizados, deploy em servidores Linux com systemd e sustentação em produção.
 
-### Desenvolvedor de Software @ Sakata Sudamerica, antiga Isla Sementes (abr/2022 – jun/2026)
+### Desenvolvedor de Software @ Sakata Sudamerica, antiga Isla Sementes (abr/2022 - jun/2026)
 
 Desenvolvimento de sistemas para as áreas de vendas, estoque, armazenagem, produção e RH, por meio de integrações entre sistemas, aplicações web em Flask e módulos para o ERP interno utilizando Odoo ERP, incluindo a publicação e a sustentação das aplicações em servidores Linux.
 
@@ -68,7 +68,7 @@ Desenvolvimento de sistemas para as áreas de vendas, estoque, armazenagem, prod
 
 ## 🌱 Projetos e voluntariado
 
-### AgendaTEC · LabNext (voluntariado, ago/2025 – hoje)
+### AgendaTEC · LabNext (voluntariado, ago/2025 - hoje)
 
 Sistema acadêmico que centraliza informações entre professores e alunos, na LabNext, agência experimental de TI da Faculdade Dom Bosco. Minha atuação:
 
@@ -81,7 +81,7 @@ Sistema acadêmico que centraliza informações entre professores e alunos, na L
 🔗 [Repositório do AgendaTEC](https://github.com/labnext-faculdade-dom-bosco/AgendaTEC)<br />
 🔗 [LabNext no GitHub](https://github.com/labnext-faculdade-dom-bosco)
 
-### Iniciação científica · Persistência poliglota (out/2023 – nov/2024)
+### Iniciação científica · Persistência poliglota (out/2023 - nov/2024)
  
 Pesquisa na Faculdade Dom Bosco sobre o uso de múltiplas tecnologias de armazenamento de dados e o panorama de utilização nas organizações da região, sob orientação de Adriana Paula Zamin Scherer.
  
@@ -103,7 +103,7 @@ Sistema que apoia a decisão de **quanto e quando repor cada item**. Em vez de f
 
 ## 🎓 Formação
 
-- Bacharelado em Sistemas de Informação, Faculdade Dom Bosco de Porto Alegre (2022 – 2026)
+- Bacharelado em Sistemas de Informação · Centro Universitário Salesiano Dom Bosco de Porto Alegre (2022 - 2026)
 
 ## 📫 Contato
 
