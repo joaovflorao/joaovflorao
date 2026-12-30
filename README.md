@@ -25,7 +25,7 @@ Atualmente atuo como Desenvolvedor Pleno na **Ergondata**, onde atuo como refer�
 - **Arquitetura:** desenho de fluxos, criação de componentes compartilhados e separação da lógica de cada cliente, para que a esteira cresça sem que um interfira no outro;
 - **Integrações:** consultas em portais, consumo de APIs e comunicação com sistemas externos;
 - **Geração de documentos:** desenvolvimento de fluxos automatizados de geração, envio e conferência;
-- **Desempenho e produção:** otimização de gargalos (como uma extração reduzida de ~4 min para 14 s), deploy em servidores Linux e investigação de logs de problemas;
+- **Desempenho e produção:** otimização de gargalos, deploy em servidores Linux e investigação de logs de problemas;
 
 ## 📈 Contribuições profissionais
 <a href="https://github.com/joaovflorao-ergondata">
